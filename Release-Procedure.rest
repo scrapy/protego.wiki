@@ -1,7 +1,3 @@
-=================
-Release Procedure
-=================
-
 To release a new version of Protego:
 
 Upgrade the version in the repository
